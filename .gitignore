@@ -1,0 +1,33 @@
+# Environment
+.env
+
+# Python
+rag_env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Obsidian
+.obsidian/
+
+# Data
+chroma_db/
+*.sqlite3
+temp_repo/
+
+# OS
+.DS_Store
+Thumbs.db
